@@ -1,0 +1,263 @@
+[
+  {
+    "id": "factory-entrance",
+    "order": 1,
+    "category": { "id": "Akses Utama", "en": "Main Access" },
+    "name": { "id": "Gerbang & Halaman Pabrik", "en": "Factory Entrance" },
+    "summary": {
+      "id": "Titik awal simulasi tur menuju kawasan penyimpanan dan lini produksi.",
+      "en": "Starting point of the simulated tour leading into storage and production zones."
+    },
+    "simulationNote": {
+      "id": "Simulasi 360° — bukan dokumentasi asli PT Lotus Indah Textile Industries.",
+      "en": "360° Simulation — not actual documentation of PT Lotus Indah Textile Industries."
+    },
+    "highlights": [
+      { "id": "Orientasi kawasan (simulasi)", "en": "Site orientation (simulated)" },
+      { "id": "Akses ke gudang & distribusi", "en": "Access to warehouse & dispatch" }
+    ],
+    "assets": {
+      "sourceType": "demo",
+      "adapterType": "equirectangular",
+      "panoramaUrl": "/panoramas/demo/4k/factory-entrance.webp",
+      "mobilePanoramaUrl": "/panoramas/demo/2k/factory-entrance.webp",
+      "thumbnailUrl": "/panoramas/demo/thumbs/factory-entrance.webp",
+      "creditId": "ph-factory-yard",
+      "isPlaceholder": true
+    },
+    "defaultView": { "yaw": "10deg", "pitch": "0deg", "zoom": 20 },
+    "floorPlan": { "x": 150, "y": 470, "headingOffsetDeg": 0 }
+  },
+  {
+    "id": "raw-material-warehouse",
+    "order": 2,
+    "category": { "id": "Pergudangan", "en": "Warehousing" },
+    "name": { "id": "Gudang Bahan Baku", "en": "Raw Material Warehouse" },
+    "summary": {
+      "id": "Ilustrasi ruang penyimpanan material awal sebelum masuk ke proses produksi.",
+      "en": "Illustration of an initial material storage room prior to production intake."
+    },
+    "simulationNote": {
+      "id": "Simulasi 360° — visual rak generik, bukan gudang asli perusahaan.",
+      "en": "360° Simulation — generic racking visual, not the actual company warehouse."
+    },
+    "highlights": [
+      { "id": "Sistem rak bernomor (simulasi)", "en": "Numbered racking layout (simulated)" },
+      { "id": "Koneksi dua arah ke Gerbang & Produksi", "en": "Two-way link to Entrance & Production" }
+    ],
+    "assets": {
+      "sourceType": "demo",
+      "adapterType": "equirectangular",
+      "panoramaUrl": "/panoramas/demo/4k/raw-material-warehouse.webp",
+      "mobilePanoramaUrl": "/panoramas/demo/2k/raw-material-warehouse.webp",
+      "thumbnailUrl": "/panoramas/demo/thumbs/raw-material-warehouse.webp",
+      "creditId": "ph-gear-store",
+      "isPlaceholder": true
+    },
+    "defaultView": { "yaw": "-20deg", "pitch": "0deg", "zoom": 18 },
+    "floorPlan": { "x": 150, "y": 318, "headingOffsetDeg": 0 }
+  },
+  {
+    "id": "yarn-production",
+    "order": 3,
+    "category": { "id": "Produksi (Demo)", "en": "Production (Demo)" },
+    "name": { "id": "Produksi Benang", "en": "Yarn Production" },
+    "summary": {
+      "id": "Area simulasi pengolahan serat menjadi benang untuk keperluan demonstrasi navigasi.",
+      "en": "Simulated fiber-to-yarn production area for navigation demonstration."
+    },
+    "simulationNote": {
+      "id": "Simulasi 360° — aula mesin generik, bukan lini pemintalan asli.",
+      "en": "360° Simulation — generic machine hall, not the actual spinning line."
+    },
+    "highlights": [
+      { "id": "Ilustrasi aula mesin berjejer", "en": "Machine-line hall illustration" },
+      { "id": "Terhubung ke Inspeksi Mutu", "en": "Shortcut to Quality Control" }
+    ],
+    "assets": {
+      "sourceType": "demo",
+      "adapterType": "equirectangular",
+      "panoramaUrl": "/panoramas/demo/4k/yarn-production.webp",
+      "mobilePanoramaUrl": "/panoramas/demo/2k/yarn-production.webp",
+      "thumbnailUrl": "/panoramas/demo/thumbs/yarn-production.webp",
+      "creditId": "ph-machine-shop-01",
+      "isPlaceholder": true
+    },
+    "defaultView": { "yaw": "-10deg", "pitch": "-2deg", "zoom": 20 },
+    "floorPlan": { "x": 340, "y": 320, "headingOffsetDeg": 0 }
+  },
+  {
+    "id": "weaving-production",
+    "order": 4,
+    "category": { "id": "Produksi (Demo)", "en": "Production (Demo)" },
+    "name": { "id": "Produksi Tenun", "en": "Weaving Production" },
+    "summary": {
+      "id": "Representasi demonstrasi zona penenunan yang dapat disesuaikan atau diganti kemudian.",
+      "en": "Demonstration representation of a weaving zone, ready to be replaced or adjusted later."
+    },
+    "simulationNote": {
+      "id": "Simulasi 360° — pembagian zona & visual belum diverifikasi sebagai fasilitas aktual.",
+      "en": "360° Simulation — zone labeling and visual are not verified actual facilities."
+    },
+    "highlights": [
+      { "id": "Aula produksi ber-crane (simulasi)", "en": "Overhead-crane hall (simulated)" },
+      { "id": "Alur lanjut ke Dyeing & Processing", "en": "Proceeds to Dyeing & Processing" }
+    ],
+    "assets": {
+      "sourceType": "demo",
+      "adapterType": "equirectangular",
+      "panoramaUrl": "/panoramas/demo/4k/weaving-production.webp",
+      "mobilePanoramaUrl": "/panoramas/demo/2k/weaving-production.webp",
+      "thumbnailUrl": "/panoramas/demo/thumbs/weaving-production.webp",
+      "creditId": "ph-machine-shop-02",
+      "isPlaceholder": true
+    },
+    "defaultView": { "yaw": "10deg", "pitch": "0deg", "zoom": 18 },
+    "floorPlan": { "x": 520, "y": 320, "headingOffsetDeg": 0 }
+  },
+  {
+    "id": "dyeing-processing",
+    "order": 5,
+    "category": { "id": "Pemrosesan (Demo)", "en": "Processing (Demo)" },
+    "name": { "id": "Dyeing & Processing", "en": "Dyeing & Processing" },
+    "summary": {
+      "id": "Simulasi visual ruang perpipaan dan panel utilitas untuk tahap pemrosesan/pewarnaan.",
+      "en": "Visual simulation of industrial piping and utility controls representing dyeing/processing."
+    },
+    "simulationNote": {
+      "id": "Simulasi 360° — menggunakan panorama boiler room CC0 sementara.",
+      "en": "360° Simulation — uses temporary CC0 boiler room panorama."
+    },
+    "highlights": [
+      { "id": "Panel kontrol utilitas (simulasi)", "en": "Utility control panels (simulated)" },
+      { "id": "Akses ke ruang Quality Control", "en": "Leads to Quality Control" }
+    ],
+    "assets": {
+      "sourceType": "demo",
+      "adapterType": "equirectangular",
+      "panoramaUrl": "/panoramas/demo/4k/dyeing-processing.webp",
+      "mobilePanoramaUrl": "/panoramas/demo/2k/dyeing-processing.webp",
+      "thumbnailUrl": "/panoramas/demo/thumbs/dyeing-processing.webp",
+      "creditId": "ph-boiler-room",
+      "isPlaceholder": true
+    },
+    "defaultView": { "yaw": "0deg", "pitch": "0deg", "zoom": 18 },
+    "floorPlan": { "x": 698, "y": 320, "headingOffsetDeg": 0 }
+  },
+  {
+    "id": "quality-control",
+    "order": 6,
+    "category": { "id": "Mutu (Demo)", "en": "Quality (Demo)" },
+    "name": { "id": "Quality Control", "en": "Quality Control" },
+    "summary": {
+      "id": "Simulasi ruang laboratorium uji untuk pengecekan konsistensi dan mutu produk.",
+      "en": "Simulated testing laboratory representing product consistency and quality inspection."
+    },
+    "simulationNote": {
+      "id": "Simulasi 360° — bukan laboratorium pengujian asli PT Lotus Indah Textile Industries.",
+      "en": "360° Simulation — not the actual testing lab of PT Lotus Indah Textile Industries."
+    },
+    "highlights": [
+      { "id": "Meja inspeksi & instrumen (simulasi)", "en": "Inspection benches & gauges (simulated)" },
+      { "id": "Pintasan inspeksi balik ke Produksi Benang", "en": "Shortcut back to Yarn Production" }
+    ],
+    "assets": {
+      "sourceType": "demo",
+      "adapterType": "equirectangular",
+      "panoramaUrl": "/panoramas/demo/4k/quality-control.webp",
+      "mobilePanoramaUrl": "/panoramas/demo/2k/quality-control.webp",
+      "thumbnailUrl": "/panoramas/demo/thumbs/quality-control.webp",
+      "creditId": "ph-vintage-measuring-lab",
+      "isPlaceholder": true
+    },
+    "defaultView": { "yaw": "0deg", "pitch": "-2deg", "zoom": 20 },
+    "floorPlan": { "x": 854, "y": 170, "headingOffsetDeg": 0 }
+  },
+  {
+    "id": "finishing-area",
+    "order": 7,
+    "category": { "id": "Penyelesaian (Demo)", "en": "Finishing (Demo)" },
+    "name": { "id": "Area Finishing", "en": "Finishing Area" },
+    "summary": {
+      "id": "Ilustrasi aula penyelesaian akhir sebelum produk dipindahkan ke gudang barang jadi.",
+      "en": "Illustration of a final finishing hall prior to transfer into finished goods storage."
+    },
+    "simulationNote": {
+      "id": "Simulasi 360° — visual aula kerja modern generik (bukan fasilitas asli).",
+      "en": "360° Simulation — generic modern workshop hall (not an actual facility)."
+    },
+    "highlights": [
+      { "id": "Pencahayaan skylight merata (simulasi)", "en": "Even skylight illumination (simulated)" },
+      { "id": "Terhubung ke Gudang Barang Jadi", "en": "Connected to Finished Goods Warehouse" }
+    ],
+    "assets": {
+      "sourceType": "demo",
+      "adapterType": "equirectangular",
+      "panoramaUrl": "/panoramas/demo/4k/finishing-area.webp",
+      "mobilePanoramaUrl": "/panoramas/demo/2k/finishing-area.webp",
+      "thumbnailUrl": "/panoramas/demo/thumbs/finishing-area.webp",
+      "creditId": "ph-university-workshop",
+      "isPlaceholder": true
+    },
+    "defaultView": { "yaw": "20deg", "pitch": "0deg", "zoom": 18 },
+    "floorPlan": { "x": 624, "y": 170, "headingOffsetDeg": 0 }
+  },
+  {
+    "id": "finished-goods-warehouse",
+    "order": 8,
+    "category": { "id": "Pergudangan", "en": "Warehousing" },
+    "name": { "id": "Gudang Barang Jadi", "en": "Finished Goods Warehouse" },
+    "summary": {
+      "id": "Simulasi aula penyimpanan barang jadi dengan jalur keselamatan lantai sebelum pengemasan.",
+      "en": "Simulated finished goods hall featuring marked floor walkways prior to packaging."
+    },
+    "simulationNote": {
+      "id": "Simulasi 360° — bukan dokumentasi gudang barang jadi asli perusahaan.",
+      "en": "360° Simulation — not actual finished goods warehouse documentation."
+    },
+    "highlights": [
+      { "id": "Jalur lintasan K3 lantai (simulasi)", "en": "Marked safety walkways (simulated)" },
+      { "id": "Alur menuju Area Pengemasan", "en": "Connects to Packaging Area" }
+    ],
+    "assets": {
+      "sourceType": "demo",
+      "adapterType": "equirectangular",
+      "panoramaUrl": "/panoramas/demo/4k/finished-goods-warehouse.webp",
+      "mobilePanoramaUrl": "/panoramas/demo/2k/finished-goods-warehouse.webp",
+      "thumbnailUrl": "/panoramas/demo/thumbs/finished-goods-warehouse.webp",
+      "creditId": "ph-industrial-workshop-foundry",
+      "isPlaceholder": true
+    },
+    "defaultView": { "yaw": "10deg", "pitch": "0deg", "zoom": 18 },
+    "floorPlan": { "x": 382, "y": 170, "headingOffsetDeg": 0 }
+  },
+  {
+    "id": "packaging-area",
+    "order": 9,
+    "category": { "id": "Distribusi (Demo)", "en": "Dispatch (Demo)" },
+    "name": { "id": "Area Pengemasan", "en": "Packaging Area" },
+    "summary": {
+      "id": "Ilustrasi zona pengepakan akhir dan akses pintu muat menuju gerbang distribusi.",
+      "en": "Illustration of final packing and loading bay access returning to the main gate."
+    },
+    "simulationNote": {
+      "id": "Simulasi 360° — bukan area pengemasan asli PT Lotus Indah Textile Industries.",
+      "en": "360° Simulation — not the actual packaging area of PT Lotus Indah Textile Industries."
+    },
+    "highlights": [
+      { "id": "Akses pintu loading bay (simulasi)", "en": "Loading bay access (simulated)" },
+      { "id": "Kembali langsung ke Gerbang Utama", "en": "Direct return to Factory Entrance" }
+    ],
+    "assets": {
+      "sourceType": "demo",
+      "adapterType": "equirectangular",
+      "panoramaUrl": "/panoramas/demo/4k/packaging-area.webp",
+      "mobilePanoramaUrl": "/panoramas/demo/2k/packaging-area.webp",
+      "thumbnailUrl": "/panoramas/demo/thumbs/packaging-area.webp",
+      "creditId": "ph-industrial-pipe-and-valve-02",
+      "isPlaceholder": true
+    },
+    "defaultView": { "yaw": "10deg", "pitch": "0deg", "zoom": 18 },
+    "floorPlan": { "x": 382, "y": 470, "headingOffsetDeg": 0 }
+  }
+]

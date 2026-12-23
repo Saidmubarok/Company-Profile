@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" role="img" aria-label="Schematic demo floor plan">
+  <defs>
+    <pattern id="minorGrid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#243a3e" stroke-width="0.7" />
+    </pattern>
+  </defs>
+
+  <!-- Base Canvas -->
+  <rect width="1000" height="640" fill="#102023" />
+  <rect width="1000" height="640" fill="url(#minorGrid)" opacity="0.65" />
+
+  <!-- Outer Facility Boundary (Schematic Demo) -->
+  <rect x="44" y="44" width="912" height="552" rx="18" fill="#13262a" stroke="#2f4f54" stroke-width="2" stroke-dasharray="10 6" />
+  <text x="64" y="76" fill="#7c989c" font-family="Inter, sans-serif" font-size="13" font-weight="600" letter-spacing="1.4">SCHEMATIC DEMO LAYOUT — NOT ACTUAL PLANT MAP</text>
+
+  <!-- Flow Corridor Connections -->
+  <g fill="none" stroke="#3c6268" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Main 1 -> 2 -> 3 -> 4 -> 5 -->
+    <path d="M 150 470 L 150 320 L 340 320 L 520 320 L 700 320" />
+    <!-- 5 -> 6 -> 7 -> 8 -> 9 -->
+    <path d="M 700 320 L 850 320 L 850 170 L 620 170 L 380 170 L 380 470" />
+    <!-- Shortcut connections -->
+    <path d="M 380 470 L 150 470" stroke-dasharray="8 8" stroke="#c4834e" stroke-width="2.5" opacity="0.7" />
+    <path d="M 850 170 L 340 170" opacity="0" />
+    <path d="M 340 320 L 340 245 L 850 245 L 850 170" stroke-dasharray="6 8" stroke="#6aa0a3" stroke-width="2" opacity="0.55" />
+  </g>
+
+  <!-- Room Blocks -->
+  <g font-family="Inter, sans-serif">
+    <!-- 01 Factory Entrance -->
+    <rect x="74" y="408" width="152" height="124" rx="12" fill="#183236" stroke="#3f6b70" stroke-width="1.5" />
+    <text x="90" y="434" fill="#c4834e" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600">01</text>
+    <text x="90" y="512" fill="#cfe0e2" font-size="12" font-weight="500">Entrance</text>
+
+    <!-- 02 Raw Material Warehouse -->
+    <rect x="74" y="256" width="152" height="124" rx="12" fill="#183236" stroke="#3f6b70" stroke-width="1.5" />
+    <text x="90" y="282" fill="#c4834e" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600">02</text>
+    <text x="90" y="360" fill="#cfe0e2" font-size="12" font-weight="500">Raw Material</text>
+
+    <!-- 03 Yarn Production -->
+    <rect x="260" y="264" width="160" height="112" rx="12" fill="#1a373c" stroke="#3f6b70" stroke-width="1.5" />
+    <text x="276" y="290" fill="#c4834e" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600">03</text>
+    <text x="276" y="358" fill="#cfe0e2" font-size="12" font-weight="500">Yarn Prod.</text>
+
+    <!-- 04 Weaving Production -->
+    <rect x="444" y="264" width="152" height="112" rx="12" fill="#1a373c" stroke="#3f6b70" stroke-width="1.5" />
+    <text x="460" y="290" fill="#c4834e" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600">04</text>
+    <text x="460" y="358" fill="#cfe0e2" font-size="12" font-weight="500">Weaving</text>
+
+    <!-- 05 Dyeing & Processing -->
+    <rect x="620" y="264" width="156" height="112" rx="12" fill="#1a373c" stroke="#3f6b70" stroke-width="1.5" />
+    <text x="636" y="290" fill="#c4834e" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600">05</text>
+    <text x="636" y="358" fill="#cfe0e2" font-size="12" font-weight="500">Dyeing / Steam</text>
+
+    <!-- 06 Quality Control -->
+    <rect x="786" y="108" width="136" height="124" rx="12" fill="#1b3c3f" stroke="#4f8285" stroke-width="1.5" />
+    <text x="802" y="134" fill="#c4834e" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600">06</text>
+    <text x="802" y="212" fill="#cfe0e2" font-size="12" font-weight="500">Quality Ctrl</text>
+
+    <!-- 07 Finishing Area -->
+    <rect x="546" y="114" width="156" height="112" rx="12" fill="#1a373c" stroke="#3f6b70" stroke-width="1.5" />
+    <text x="562" y="140" fill="#c4834e" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600">07</text>
+    <text x="562" y="208" fill="#cfe0e2" font-size="12" font-weight="500">Finishing</text>
+
+    <!-- 08 Finished Goods Warehouse -->
+    <rect x="304" y="114" width="156" height="112" rx="12" fill="#183236" stroke="#3f6b70" stroke-width="1.5" />
+    <text x="320" y="140" fill="#c4834e" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600">08</text>
+    <text x="320" y="208" fill="#cfe0e2" font-size="12" font-weight="500">Finished Goods</text>
+
+    <!-- 09 Packaging Area -->
+    <rect x="304" y="408" width="156" height="124" rx="12" fill="#183236" stroke="#3f6b70" stroke-width="1.5" />
+    <text x="320" y="434" fill="#c4834e" font-family="JetBrains Mono, monospace" font-size="13" font-weight="600">09</text>
+    <text x="320" y="512" fill="#cfe0e2" font-size="12" font-weight="500">Packaging</text>
+  </g>
+
+  <!-- Subtle Legend -->
+  <g transform="translate(550, 444)" font-family="Inter, sans-serif" font-size="11.5" fill="#9ab3b7">
+    <rect width="372" height="84" rx="10" fill="#0d1a1c" stroke="#264044" stroke-width="1" />
+    <circle cx="24" cy="28" r="6" fill="#c4834e" />
+    <text x="40" y="32">Active viewpoint &amp; FOV direction</text>
+    <line x1="18" y1="56" x2="34" y2="56" stroke="#3c6268" stroke-width="3" />
+    <text x="44" y="60">Simulated navigation corridor</text>
+    <line x1="226" y1="56" x2="246" y2="56" stroke="#c4834e" stroke-width="2.5" stroke-dasharray="5 5" />
+    <text x="256" y="60">Dispatch return</text>
+  </g>
+</svg>

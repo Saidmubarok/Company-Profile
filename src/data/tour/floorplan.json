@@ -1,0 +1,11 @@
+{
+  "id": "demo-schematic-v1",
+  "imageUrl": "/floorplan/factory-map.svg",
+  "width": 1000,
+  "height": 640,
+  "isPlaceholder": true,
+  "label": {
+    "id": "Denah Skematik Simulasi (Bukan Peta Pabrik Asli)",
+    "en": "Schematic Simulation Layout (Not Actual Plant Map)"
+  }
+}

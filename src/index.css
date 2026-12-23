@@ -1,0 +1,166 @@
+@import "tailwindcss";
+
+:root {
+  --brand-teal: #0f3d3e;
+  --brand-teal-deep: #0b2627;
+  --brand-teal-muted: #1b5254;
+  --brand-accent: #c4834e;
+  --brand-accent-hover: #b2723e;
+
+  --surface-paper: #f7f6f2;
+  --surface-stone: #eae7df;
+  --surface-card: #ffffff;
+  --ink-primary: #1a1d1f;
+  --ink-secondary: #535b5f;
+  --border-subtle: #dcd8ce;
+
+  --glass-bg: rgba(13, 21, 23, 0.78);
+  --glass-bg-hover: rgba(20, 33, 36, 0.9);
+  --glass-border: rgba(255, 255, 255, 0.14);
+  --glass-ink: #f3f5f5;
+  --glass-muted: #b0c0c2;
+
+  --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    color: var(--ink-primary);
+    background-color: var(--surface-paper);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Native modal dialog containment (per Modern Web Guidance) */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  background: rgba(8, 14, 16, 0.65);
+  backdrop-filter: blur(4px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Subtle Photo Sphere Viewer customization */
+.psv-container {
+  font-family: var(--font-body);
+  background: #0d1618;
+}
+
+.psv-tooltip {
+  background: var(--glass-bg) !important;
+  border: 1px solid var(--glass-border) !important;
+  color: var(--glass-ink) !important;
+  backdrop-filter: blur(10px);
+  border-radius: 10px !important;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35) !important;
+  font-size: 12.5px !important;
+  padding: 6px 10px !important;
+}
+
+.psv-tooltip-content {
+  padding: 2px 4px !important;
+}
+
+/* Custom info hotspot button rendered by MarkersPlugin */
+.tour-info-marker {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 9999px;
+  background: rgba(15, 61, 62, 0.92);
+  color: #f7f6f2;
+  border: 2px solid #f7f6f2;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  transition: transform 0.16s ease, background-color 0.16s ease;
+}
+
+.tour-info-marker:hover,
+.tour-info-marker:focus-visible {
+  transform: scale(1.12);
+  background: var(--brand-accent);
+  outline: 2px solid #ffffff;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tour-info-marker {
+    transition: background-color 0.16s ease;
+  }
+  .tour-info-marker:hover,
+  .tour-info-marker:focus-visible {
+    transform: none;
+  }
+}
+
+/* Custom navigation arrow styling for VirtualTourPlugin */
+.psv-virtual-tour-link {
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.55));
+}
+
+/* Keep MapPlugin widget harmonious with viewer chrome */
+.psv-map__container {
+  border: 1px solid var(--glass-border) !important;
+  border-radius: 14px !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45) !important;
+  background: rgba(16, 32, 35, 0.92) !important;
+}
+
+.psv-map__button {
+  background: rgba(13, 21, 23, 0.88) !important;
+  border: 1px solid var(--glass-border) !important;
+  color: var(--glass-ink) !important;
+}
+
+.psv-map--bottom-left {
+  bottom: 20px !important;
+  left: 20px !important;
+}
+
+.psv-map--closed.psv-map--bottom-left .psv-map__button {
+  width: 44px !important;
+  height: 44px !important;
+}
+
+/* Position Compass cleanly beneath the top navigation bar (never blocking Daftar Area) */
+.psv-compass.psv-compass--top-right {
+  top: 74px !important;
+  right: 16px !important;
+  opacity: 0.92;
+  pointer-events: auto;
+}
+
+/* Ensure custom bilingual error card sits above PSV's built-in overlay */
+.psv-overlay {
+  z-index: 25 !important;
+}
+
+@media (max-width: 640px) {
+  .psv-compass {
+    display: none !important;
+  }
+  .psv-map--bottom-left {
+    bottom: 16px !important;
+    left: 12px !important;
+  }
+}

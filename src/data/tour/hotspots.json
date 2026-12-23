@@ -1,0 +1,151 @@
+[
+  {
+    "id": "hs-entrance-overview",
+    "nodeId": "factory-entrance",
+    "yaw": "-12deg",
+    "pitch": "4deg",
+    "kind": "process",
+    "title": { "id": "Titik Masuk Simulasi", "en": "Simulated Entry Point" },
+    "description": {
+      "id": "Area ini mendemonstrasikan bagaimana pengunjung akan menyambut tur pabrik dari halaman luar menuju gedung penyimpanan dan produksi.",
+      "en": "This point demonstrates how visitors begin a factory tour from the exterior yard into storage and production buildings."
+    },
+    "details": [
+      { "id": "Status aset: Panorama CC0 sementara", "en": "Asset status: Temporary CC0 panorama" },
+      { "id": "Navigasi: Gunakan panah lantai atau mini-map", "en": "Navigation: Use floor arrows or mini-map" }
+    ],
+    "isSimulation": true
+  },
+  {
+    "id": "hs-raw-racking",
+    "nodeId": "raw-material-warehouse",
+    "yaw": "28deg",
+    "pitch": "-4deg",
+    "kind": "process",
+    "title": { "id": "Zonasi Penyimpanan Bahan (Demo)", "en": "Material Storage Zoning (Demo)" },
+    "description": {
+      "id": "Contoh penempatan hotspot informasi untuk menjelaskan klasifikasi lot bahan baku, pencatatan masuk, dan kesiapan pasok ke produksi.",
+      "en": "Example info hotspot explaining how raw material lot classification, receiving logs, and production readiness can be documented."
+    },
+    "details": [
+      { "id": "Tidak menampilkan volume atau kapasitas aktual", "en": "Does not represent actual stock or capacity" },
+      { "id": "Konten dapat diubah melalui hotspots.json", "en": "Editable via hotspots.json without code changes" }
+    ],
+    "isSimulation": true
+  },
+  {
+    "id": "hs-yarn-machine",
+    "nodeId": "yarn-production",
+    "yaw": "10deg",
+    "pitch": "-5deg",
+    "kind": "machine",
+    "title": { "id": "Ilustrasi Mesin Lini Benang", "en": "Yarn Line Machine Illustration" },
+    "description": {
+      "id": "Placeholder informasi teknis untuk mendemonstrasikan spesifikasi mesin pemintalan atau penggulungan ketika dokumentasi pabrik asli sudah tersedia.",
+      "en": "Technical info placeholder demonstrating how spinning or winding equipment details will appear once real plant photos are supplied."
+    },
+    "details": [
+      { "id": "Visual ruangan: Machine Shop 01 (CC0)", "en": "Scene visual: Machine Shop 01 (CC0)" },
+      { "id": "Tidak mengklaim tipe/jumlah mesin aktual", "en": "Makes no claim of actual machine count or model" }
+    ],
+    "isSimulation": true
+  },
+  {
+    "id": "hs-weaving-flow",
+    "nodeId": "weaving-production",
+    "yaw": "-15deg",
+    "pitch": "6deg",
+    "kind": "process",
+    "title": { "id": "Catatan Zona Tenun (Simulasi)", "en": "Weaving Zone Note (Simulation)" },
+    "description": {
+      "id": "Area ini disiapkan sebagai contoh struktur tur 9 zona. Nama maupun urutan zona dapat disesuaikan dengan lini operasional resmi perusahaan.",
+      "en": "Prepared as part of the 9-zone tour prototype. Zone names and sequence can be tailored to match verified plant operations."
+    },
+    "details": [
+      { "id": "Tersedia navigasi bolak-balik ke area sebelumnya", "en": "Two-way navigation back to previous area enabled" }
+    ],
+    "isSimulation": true
+  },
+  {
+    "id": "hs-dyeing-utility",
+    "nodeId": "dyeing-processing",
+    "yaw": "8deg",
+    "pitch": "0deg",
+    "kind": "machine",
+    "title": { "id": "Panel Kontrol & Utilitas (Simulasi)", "en": "Control Panel & Utility (Simulation)" },
+    "description": {
+      "id": "Menggunakan panorama boiler room CC0 untuk menggambarkan area perpipaan dan kontrol suhu/uap pada tahap pemrosesan warna.",
+      "en": "Uses a CC0 boiler room panorama to illustrate industrial piping and temperature/steam control in processing stages."
+    },
+    "details": [
+      { "id": "Sumber visual: Poly Haven Boiler Room (CC0)", "en": "Visual source: Poly Haven Boiler Room (CC0)" },
+      { "id": "Bukan ruang pewarnaan asli perusahaan", "en": "Not the actual company dyeing room" }
+    ],
+    "isSimulation": true
+  },
+  {
+    "id": "hs-qc-inspection",
+    "nodeId": "quality-control",
+    "yaw": "-20deg",
+    "pitch": "-5deg",
+    "kind": "quality",
+    "title": { "id": "Titik Uji Mutu (Simulasi)", "en": "Quality Inspection Point (Simulation)" },
+    "description": {
+      "id": "Contoh panel informasi bagi pelanggan B2B untuk memahami alur pemeriksaan mutu. Sertifikasi terverifikasi perusahaan meliputi ISO 9001:2015, ISO 14001:2015, dan STANDARD 100 by OEKO-TEX®.",
+      "en": "Example info panel for B2B buyers illustrating quality check points. Verified company certifications include ISO 9001:2015, ISO 14001:2015, and STANDARD 100 by OEKO-TEX®."
+    },
+    "details": [
+      { "id": "Sertifikasi OEKO-TEX® Test Report: 55041", "en": "OEKO-TEX® Test Report: 55041" },
+      { "id": "Visual ruangan: Lab pengukuran generik (CC0)", "en": "Room visual: Generic measuring lab (CC0)" }
+    ],
+    "isSimulation": true
+  },
+  {
+    "id": "hs-finishing-bench",
+    "nodeId": "finishing-area",
+    "yaw": "-35deg",
+    "pitch": "-4deg",
+    "kind": "process",
+    "title": { "id": "Area Penyelesaian Akhir (Demo)", "en": "Finishing Stage (Demo)" },
+    "description": {
+      "id": "Contoh titik keterangan untuk inspeksi permukaan dan persiapan akhir sebelum produk dipindahkan ke penyimpanan barang jadi.",
+      "en": "Example info point for final surface inspection and preparation before products transfer to finished goods storage."
+    },
+    "details": [
+      { "id": "Status: Visual simulasi sementara", "en": "Status: Temporary simulation visual" }
+    ],
+    "isSimulation": true
+  },
+  {
+    "id": "hs-fgw-safety",
+    "nodeId": "finished-goods-warehouse",
+    "yaw": "-25deg",
+    "pitch": "-10deg",
+    "kind": "safety",
+    "title": { "id": "Jalur Keselamatan & Akses", "en": "Safety Walkway & Access" },
+    "description": {
+      "id": "Ilustrasi bagaimana marka lantai K3 dan zonasi penyimpanan dapat ditunjukkan secara interaktif pada tur virtual pabrik.",
+      "en": "Illustrates how floor safety markings and storage zones can be highlighted interactively in a factory virtual tour."
+    },
+    "details": [
+      { "id": "Visual: Industrial Workshop Foundry (CC0)", "en": "Visual: Industrial Workshop Foundry (CC0)" }
+    ],
+    "isSimulation": true
+  },
+  {
+    "id": "hs-pack-dispatch",
+    "nodeId": "packaging-area",
+    "yaw": "-28deg",
+    "pitch": "-2deg",
+    "kind": "process",
+    "title": { "id": "Pengemasan & Pintu Distribusi (Demo)", "en": "Packaging & Dispatch Bay (Demo)" },
+    "description": {
+      "id": "Contoh titik akhir alur tur menuju area muat barang. Klik panah pintu keluar untuk kembali ke halaman gerbang utama.",
+      "en": "Example end-of-flow marker at the loading bay. Click the exit arrow to loop back to the factory entrance."
+    },
+    "details": [
+      { "id": "Tidak mencantumkan data pengiriman/SLA fiktif", "en": "Contains no fictional shipping or SLA claims" }
+    ],
+    "isSimulation": true
+  }
+]

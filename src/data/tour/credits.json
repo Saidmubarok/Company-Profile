@@ -1,0 +1,119 @@
+[
+  {
+    "id": "ph-factory-yard",
+    "assetName": "Factory Yard",
+    "author": "Sergej Majboroda",
+    "source": "Poly Haven",
+    "sourceUrl": "https://polyhaven.com/a/factory_yard",
+    "license": "CC0 1.0 (Public Domain)",
+    "licenseUrl": "https://polyhaven.com/license",
+    "note": {
+      "id": "Panorama 360° equirectangular industri sementara (bukan halaman pabrik asli).",
+      "en": "Temporary industrial 360° equirectangular panorama (not the actual factory yard)."
+    }
+  },
+  {
+    "id": "ph-gear-store",
+    "assetName": "Gear Store",
+    "author": "Dimitrios Savva, Jarod Guest",
+    "source": "Poly Haven",
+    "sourceUrl": "https://polyhaven.com/a/gear_store",
+    "license": "CC0 1.0 (Public Domain)",
+    "licenseUrl": "https://polyhaven.com/license",
+    "note": {
+      "id": "Panorama 360° ruang rak penyimpanan sementara (bukan gudang bahan baku asli).",
+      "en": "Temporary storage rack 360° panorama (not the actual raw material warehouse)."
+    }
+  },
+  {
+    "id": "ph-machine-shop-01",
+    "assetName": "Machine Shop 01",
+    "author": "Sergej Majboroda",
+    "source": "Poly Haven",
+    "sourceUrl": "https://polyhaven.com/a/machine_shop_01",
+    "license": "CC0 1.0 (Public Domain)",
+    "licenseUrl": "https://polyhaven.com/license",
+    "note": {
+      "id": "Panorama 360° aula permesinan industri generik (bukan area pemintalan asli).",
+      "en": "Generic industrial machine hall 360° panorama (not the actual spinning floor)."
+    }
+  },
+  {
+    "id": "ph-machine-shop-02",
+    "assetName": "Machine Shop 02",
+    "author": "Sergej Majboroda",
+    "source": "Poly Haven",
+    "sourceUrl": "https://polyhaven.com/a/machine_shop_02",
+    "license": "CC0 1.0 (Public Domain)",
+    "licenseUrl": "https://polyhaven.com/license",
+    "note": {
+      "id": "Panorama 360° aula produksi industri generik (bukan area tenun asli).",
+      "en": "Generic industrial production hall 360° panorama (not the actual weaving floor)."
+    }
+  },
+  {
+    "id": "ph-boiler-room",
+    "assetName": "Boiler Room",
+    "author": "Oliksiy Yakovlyev",
+    "source": "Poly Haven",
+    "sourceUrl": "https://polyhaven.com/a/boiler_room",
+    "license": "CC0 1.0 (Public Domain)",
+    "licenseUrl": "https://polyhaven.com/license",
+    "note": {
+      "id": "Panorama 360° ruang utilitas/boiler industri (simulasi visual area dyeing & processing).",
+      "en": "Industrial utility/boiler room 360° panorama (visual stand-in for dyeing & processing)."
+    }
+  },
+  {
+    "id": "ph-vintage-measuring-lab",
+    "assetName": "Vintage Measuring Lab",
+    "author": "Oliksiy Yakovlyev",
+    "source": "Poly Haven",
+    "sourceUrl": "https://polyhaven.com/a/vintage_measuring_lab",
+    "license": "CC0 1.0 (Public Domain)",
+    "licenseUrl": "https://polyhaven.com/license",
+    "note": {
+      "id": "Panorama 360° laboratorium pengukuran industri (bukan ruang QC asli).",
+      "en": "Industrial measuring lab 360° panorama (not the actual QC lab)."
+    }
+  },
+  {
+    "id": "ph-university-workshop",
+    "assetName": "University Workshop",
+    "author": "Savva Zakharov",
+    "source": "Poly Haven",
+    "sourceUrl": "https://polyhaven.com/a/university_workshop",
+    "license": "CC0 1.0 (Public Domain)",
+    "licenseUrl": "https://polyhaven.com/license",
+    "note": {
+      "id": "Panorama 360° aula kerja modern (simulasi visual area finishing).",
+      "en": "Modern workshop hall 360° panorama (visual stand-in for finishing area)."
+    }
+  },
+  {
+    "id": "ph-industrial-workshop-foundry",
+    "assetName": "Industrial Workshop Foundry",
+    "author": "Dimitrios Savva, Jarod Guest",
+    "source": "Poly Haven",
+    "sourceUrl": "https://polyhaven.com/a/industrial_workshop_foundry",
+    "license": "CC0 1.0 (Public Domain)",
+    "licenseUrl": "https://polyhaven.com/license",
+    "note": {
+      "id": "Panorama 360° aula industri berjalur keselamatan (simulasi gudang barang jadi).",
+      "en": "Industrial hall with safety walkways 360° panorama (stand-in for finished goods warehouse)."
+    }
+  },
+  {
+    "id": "ph-industrial-pipe-and-valve-02",
+    "assetName": "Industrial Pipe & Valve 02",
+    "author": "Philip Modin",
+    "source": "Poly Haven",
+    "sourceUrl": "https://polyhaven.com/a/industrial_pipe_and_valve_02",
+    "license": "CC0 1.0 (Public Domain)",
+    "licenseUrl": "https://polyhaven.com/license",
+    "note": {
+      "id": "Panorama 360° gudang industri dengan pintu loading bay (simulasi area pengemasan).",
+      "en": "Industrial warehouse with loading bay 360° panorama (stand-in for packaging area)."
+    }
+  }
+]
